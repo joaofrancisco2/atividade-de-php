@@ -1,0 +1,16 @@
+
+body {
+    font-family: Arial;
+    margin: 20px;
+    background-color: antiquewhite;
+}
+.menu {
+    background-color: #f0f0f0;
+    padding: 10px;
+    display: inline-block;
+}
+.menu a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: blue;
+}
